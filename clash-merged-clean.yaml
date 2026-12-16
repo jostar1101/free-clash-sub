@@ -3,183 +3,247 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- name: 美国+CloudFlare节点_P
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
+  network: ws
+  ws-opts:
+    path: /PRqCczzbfWhvkKK6
+    headers:
+      Host: worker3.xoxid22463.workers.dev
 - name: 新西兰+V2CROSS.COM_P
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 新西兰+V2CROSS.COM_P_1
   type: ss
-  server: 202.50.253.63
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 日本+东京Amazon数据中心_P
+- name: 新西兰+V2CROSS.COM_P_2
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 日本+东京都Amazon数据中心_P
   type: trojan
   server: sclass-c2.catcat321.com
   port: 20003
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
-- name: 新西兰+V2CROSS.COM_P_2
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 新西兰+V2CROSS.COM_P_3
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国+麻省理工学院_P
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 新西兰+V2CROSS.COM_P_4
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 82.47.152.95
-  port: 42000
-  username: userLjVB
-  password: Ks4Iab43
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 168.222.8.4
-  port: 42000
-  username: JPjarpW3
-  password: ao3W5ZML
 - name: US - zhuhai.uk
   type: http
-  server: 192.236.244.199
-  port: 8443
-  tls: true
-  sni: 192.236.244.199
-  skip-cert-verify: true
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: T2clM0QlM0Q6
-- name: VN - zhuhai.uk
-  type: http
-  server: 14.225.71.128
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: AU - zhuhai.uk
-  type: http
-  server: 116.90.72.242
-  port: 443
-  tls: true
-  sni: 116.90.72.242
-  skip-cert-verify: true
-- name: DE - zhuhai.uk
-  type: http
-  server: 158.173.154.1
-  port: 9002
-  tls: true
-  sni: 158.173.154.1
-  skip-cert-verify: true
-- name: SG - zhuhai.uk
-  type: http
-  server: 154.26.138.166
-  port: 443
-  tls: true
-  sni: 154.26.138.166
-  skip-cert-verify: true
-- name: SG - zhuhai.uk 02
-  type: hysteria2
-  server: 66.42.62.253
-  port: 443
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-- name: AT - zhuhai.uk
-  type: http
-  server: 146.70.244.2
+  server: 137.175.22.40
   port: 443
   tls: true
   skip-cert-verify: true
 - name: US - zhuhai.uk 02
   type: http
-  server: 138.199.35.205
+  server: 138.199.35.196
   port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 138.199.35.205
-  skip-cert-verify: true
-- name: HK - zhuhai.uk
-  type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
-- name: SG - zhuhai.uk 03
-  type: http
-  server: 154.26.138.233
-  port: 443
-  tls: true
-  sni: 154.26.138.233
   skip-cert-verify: true
 - name: US - zhuhai.uk 03
   type: http
-  server: fan.596189.xyz
+  server: 24.225.10.211
   port: 443
   tls: true
-  skip-cert-verify: true
-- name: DE - zhuhai.uk 02
-  type: http
-  server: 158.173.154.3
-  port: 9002
-  tls: true
-  sni: 158.173.154.3
+  sni: 24.225.10.211
   skip-cert-verify: true
 - name: US - zhuhai.uk 04
+  type: http
+  server: 137.175.22.41
+  port: 443
+  tls: true
+  sni: 137.175.22.41
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  sni: 172.64.68.89
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06
   type: http
   server: 138.199.35.195
   port: 9002
   tls: true
   sni: 138.199.35.195
   skip-cert-verify: true
-- name: US - zhuhai.uk 05
+- name: US - zhuhai.uk 07
   type: http
-  server: 138.199.35.203
-  port: 9002
+  server: 38.28.193.122
+  port: 443
   tls: true
-  sni: 138.199.35.203
+  sni: 38.28.193.122
   skip-cert-verify: true
-- name: US - zhuhai.uk 06
+- name: TW - zhuhai.uk
   type: http
-  server: 138.199.35.206
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 08
+  type: http
+  server: 138.199.35.197
   port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09
+  type: http
+  server: 137.175.22.85
+  port: 443
+  tls: true
+  sni: 137.175.22.85
+  skip-cert-verify: true
+- name: US - zhuhai.uk 10
+  type: http
+  server: 138.199.35.215
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.215
+  skip-cert-verify: true
+- name: US - zhuhai.uk 11
+  type: http
+  server: fireside.bringyour.com
+  port: 7167
+  username: 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG
+  password: x
+  tls: true
+  sni: fireside.bringyour.com
+- name: DE - zhuhai.uk
+  type: http
+  server: 149.36.50.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 12
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.198
+  skip-cert-verify: true
+- name: GB - zhuhai.uk
+  type: http
+  server: 84.17.50.193
+  port: 443
   tls: true
   skip-cert-verify: true
 - name: JP - zhuhai.uk
+  type: http
+  server: 18.182.134.122
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 13
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7161
+  username: 06H4KQG98CNRCKRM5V05425EUDC6KSFADCEARF2L4OAJ3849R2H29DUB2C
+  password: x
+  tls: true
+- name: US - zhuhai.uk 14
+  type: http
+  server: 184.188.139.2
+  port: 8090
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 15
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  uuid: 649781be-b5c8-431d-ba29-b535542d102c
+  tls: true
+  servername: 8a4cf836.ys1.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 8a4cf836.ys1.ccwu.cc
+- name: FR - zhuhai.uk
+  type: http
+  server: 82.66.235.221
+  port: 443
+  tls: true
+  sni: 82.66.235.221
+  skip-cert-verify: true
+- name: HK - zhuhai.uk
   type: socks5
-  server: 103.248.150.50
-  port: 42000
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: JP - zhuhai.uk 02
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: HK - zhuhai.uk 02
   type: socks5
-  server: 103.248.150.238
-  port: 42000
-  username: tB4vN7qP
-  password: J5rM2xL9
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+- name: KR - zhuhai.uk 02
+  type: anytls
+  server: h1.woyaosongwaimai.top
+  port: 55014
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  udp: true
+  sni: atlkr1.jueduibupao.top
+  skip-cert-verify: true
+- name: SG - zhuhai.uk
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
+- name: SG - zhuhai.uk 02
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: VN - zhuhai.uk
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: ID - zhuhai.uk
+  type: socks5
+  server: 203.84.138.59
+  port: 62000
+  username: 9tcjLp2W
+  password: RRWtX6XP
+- name: HK - zhuhai.uk 01
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27120
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - name: 🇨🇦CA加拿大丨yoyapai.com
   type: trojan
   server: 104.16.73.213
@@ -7755,33 +7819,40 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
+  - 美国+CloudFlare节点_P
   - 新西兰+V2CROSS.COM_P
   - 新西兰+V2CROSS.COM_P_1
-  - 日本+东京Amazon数据中心_P
   - 新西兰+V2CROSS.COM_P_2
-  - 新西兰+V2CROSS.COM_P_3
-  - 美国+麻省理工学院_P
-  - 新西兰+V2CROSS.COM_P_4
-  - TH - zhuhai.uk
-  - TH - zhuhai.uk 02
+  - 日本+东京都Amazon数据中心_P
   - US - zhuhai.uk
-  - KR - zhuhai.uk
-  - VN - zhuhai.uk
-  - AU - zhuhai.uk
-  - DE - zhuhai.uk
-  - SG - zhuhai.uk
-  - SG - zhuhai.uk 02
-  - AT - zhuhai.uk
   - US - zhuhai.uk 02
-  - HK - zhuhai.uk
-  - SG - zhuhai.uk 03
   - US - zhuhai.uk 03
-  - DE - zhuhai.uk 02
   - US - zhuhai.uk 04
   - US - zhuhai.uk 05
   - US - zhuhai.uk 06
+  - US - zhuhai.uk 07
+  - TW - zhuhai.uk
+  - US - zhuhai.uk 08
+  - US - zhuhai.uk 09
+  - US - zhuhai.uk 10
+  - US - zhuhai.uk 11
+  - DE - zhuhai.uk
+  - US - zhuhai.uk 12
+  - GB - zhuhai.uk
   - JP - zhuhai.uk
-  - JP - zhuhai.uk 02
+  - US - zhuhai.uk 13
+  - US - zhuhai.uk 14
+  - US - zhuhai.uk 15
+  - FR - zhuhai.uk
+  - HK - zhuhai.uk
+  - HK - zhuhai.uk 02
+  - KR - zhuhai.uk
+  - KR - zhuhai.uk 02
+  - SG - zhuhai.uk
+  - SG - zhuhai.uk 02
+  - VN - zhuhai.uk
+  - ID - zhuhai.uk
+  - HK - zhuhai.uk 01
   - 🇨🇦CA加拿大丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
   - ❓未知丨yoyapai.com
@@ -7808,46 +7879,46 @@ proxy-groups:
   - ❓未知丨yoyapai.com_3
   - 🇺🇸US美國丨yoyapai.com_2
   - 🇺🇸 US美國丨yoyapai.com
-  - 🇺🇸 US美國丨yoyapai.com_1
-  - 🇷🇺 RU俄羅斯丨yoyapai.com
-  - 🇺🇸US美國丨yoyapai.com_3
-  - 🇺🇸US美國丨yoyapai.com_4
-  - 🇺🇸US美國丨yoyapai.com_5
-  - 🇺🇸US美國丨yoyapai.com_6
-  - 🇺🇸US美國丨yoyapai.com_7
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
+  - 美国+CloudFlare节点_P
   - 新西兰+V2CROSS.COM_P
   - 新西兰+V2CROSS.COM_P_1
-  - 日本+东京Amazon数据中心_P
   - 新西兰+V2CROSS.COM_P_2
-  - 新西兰+V2CROSS.COM_P_3
-  - 美国+麻省理工学院_P
-  - 新西兰+V2CROSS.COM_P_4
-  - TH - zhuhai.uk
-  - TH - zhuhai.uk 02
+  - 日本+东京都Amazon数据中心_P
   - US - zhuhai.uk
-  - KR - zhuhai.uk
-  - VN - zhuhai.uk
-  - AU - zhuhai.uk
-  - DE - zhuhai.uk
-  - SG - zhuhai.uk
-  - SG - zhuhai.uk 02
-  - AT - zhuhai.uk
   - US - zhuhai.uk 02
-  - HK - zhuhai.uk
-  - SG - zhuhai.uk 03
   - US - zhuhai.uk 03
-  - DE - zhuhai.uk 02
   - US - zhuhai.uk 04
   - US - zhuhai.uk 05
   - US - zhuhai.uk 06
+  - US - zhuhai.uk 07
+  - TW - zhuhai.uk
+  - US - zhuhai.uk 08
+  - US - zhuhai.uk 09
+  - US - zhuhai.uk 10
+  - US - zhuhai.uk 11
+  - DE - zhuhai.uk
+  - US - zhuhai.uk 12
+  - GB - zhuhai.uk
   - JP - zhuhai.uk
-  - JP - zhuhai.uk 02
+  - US - zhuhai.uk 13
+  - US - zhuhai.uk 14
+  - US - zhuhai.uk 15
+  - FR - zhuhai.uk
+  - HK - zhuhai.uk
+  - HK - zhuhai.uk 02
+  - KR - zhuhai.uk
+  - KR - zhuhai.uk 02
+  - SG - zhuhai.uk
+  - SG - zhuhai.uk 02
+  - VN - zhuhai.uk
+  - ID - zhuhai.uk
+  - HK - zhuhai.uk 01
   - 🇨🇦CA加拿大丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
   - ❓未知丨yoyapai.com
