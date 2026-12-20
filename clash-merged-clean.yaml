@@ -3,18 +3,42 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 丹麦 V2CROSS.COM_P
+- name: 美国+亚利桑那州马里科帕县菲尼克斯市Nobis技术集团有限公司_P
+  type: trojan
+  server: 108.62.160.192
+  port: 8443
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- name: 美国 加州_P
   type: vmess
-  server: 158.173.140.8
+  server: 64.204.147.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  sni: xmfhlpy.com
+- name: 美国 _P
+  type: vmess
+  server: 40.27.216.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   sni: xmfhlpy.com
+- name: 美国+加州_P
+  type: ss
+  server: 64.204.147.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 乌克兰 V2CROSS.COM_P
   type: vmess
-  server: 178.93.212.159
+  server: 178.93.212.231
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -23,8 +47,26 @@ proxies:
   sni: xmfhlpy.com
 - name: 乌克兰 V2CROSS.COM_P_1
   type: vmess
-  server: 178.93.212.233
+  server: 178.93.212.80
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  sni: xmfhlpy.com
+- name: 西班牙 V2CROSS.COM_P
+  type: vmess
+  server: 93.177.115.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  sni: xmfhlpy.com
+- name: 美国 _P_1
+  type: vmess
+  server: 40.27.216.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -32,244 +74,197 @@ proxies:
   sni: xmfhlpy.com
 - name: 乌克兰 V2CROSS.COM_P_2
   type: vmess
-  server: 178.93.212.114
-  port: 11371
+  server: 178.93.212.71
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   sni: xmfhlpy.com
-- name: 乌克兰 V2CROSS.COM_P_3
-  type: vmess
-  server: 178.93.212.177
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  sni: xmfhlpy.com
-- name: 丹麦+V2CROSS.COM_P
-  type: ss
-  server: 158.173.4.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 美国 V2CROSS.COM_P
   type: vmess
-  server: 173.232.182.168
+  server: 173.232.182.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  sni: xmfhlpy.com
+- name: 美国+Xerox_P
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+- name: 美国 加州_P_1
+  type: vmess
+  server: 64.204.147.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   sni: xmfhlpy.com
-- name: 乌克兰+V2CROSS.COM_P_1
-  type: ss
-  server: 178.93.212.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国+加州_P
-  type: ss
-  server: 64.204.147.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 乌克兰 V2CROSS.COM_P_4
+- name: 英国 V2CROSS.COM_P
   type: vmess
-  server: 178.93.212.116
-  port: 1270
+  server: 82.153.233.42
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   sni: xmfhlpy.com
-- name: 美国+联合航空通信网络(北部通用)_P
-  type: ss
-  server: 76.9.109.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 乌克兰 V2CROSS.COM_P_5
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  sni: xmfhlpy.com
-- name: 新西兰+V2CROSS.COM_P
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 乌克兰 V2CROSS.COM_P_6
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  sni: xmfhlpy.com
-- name: 乌克兰+V2CROSS.COM_P_2
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: HK - zhuhai.uk
-  type: anytls
-  server: 5641sdds.df6h451rh.xin
+- name: NL - zhuhai.uk
+  type: http
+  server: 103.97.88.154
   port: 443
-  password: 0324fbc29561
-  udp: true
-  sni: images.ctfassets.net
+  username: 'null'
+  password: 'null'
+  tls: true
   skip-cert-verify: true
 - name: US - zhuhai.uk 02
-  type: http
-  server: 24.142.229.178
-  port: 8090
-  tls: true
-  sni: 24.142.229.178
+  type: anytls
+  server: taiji.lol
+  port: 27456
+  password: f96cbf56-d2fa-4524-b51b-9fe3685ad319
+  udp: true
+  sni: 127.0.0.1
+  alpn:
+  - h2
   skip-cert-verify: true
+  client-fingerprint: chrome
 - name: US - zhuhai.uk 03
   type: http
-  server: 138.199.35.210
+  server: 138.199.35.197
   port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 138.199.35.197
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 02
+  type: http
+  server: 51.159.225.196
+  port: 23856
+  username: 'null'
+  password: None
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 04
+- name: NL - zhuhai.uk 03
   type: http
-  server: 84.233.159.193
+  server: 84.17.47.147
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 84.17.47.147
+  skip-cert-verify: true
+- name: JP - zhuhai.uk 02
+  type: http
+  server: 64.176.51.83
+  port: 8443
+  tls: true
+  sni: 64.176.51.83
+  skip-cert-verify: true
+- name: LU - zhuhai.uk
+  type: http
+  server: 185.221.132.242
   port: 443
   tls: true
   skip-cert-verify: true
 - name: GB - zhuhai.uk
   type: http
-  server: 185.164.138.156
+  server: 203.25.108.72
   port: 443
   tls: true
+  sni: 203.25.108.72
   skip-cert-verify: true
-- name: AL - zhuhai.uk
+- name: NL - zhuhai.uk 04
   type: http
-  server: 87.120.103.226
+  server: 185.140.209.235
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 185.140.209.235
+  skip-cert-verify: true
+- name: ID - zhuhai.uk
+  type: http
+  server: 103.86.117.202
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 103.86.117.202
+  skip-cert-verify: true
+- name: LV - zhuhai.uk
+  type: http
+  server: 85.203.39.130
   port: 443
   tls: true
-  sni: 87.120.103.226
+  sni: 85.203.39.130
   skip-cert-verify: true
-- name: GR - zhuhai.uk
+- name: NL - zhuhai.uk 05
   type: http
-  server: 149.22.85.65
+  server: 51.158.243.91
   port: 443
-  tls: true
-  sni: 149.22.85.65
-  skip-cert-verify: true
-- name: DE - zhuhai.uk
-  type: http
-  server: 87.249.132.97
-  port: 9443
+  username: 'null'
+  password: None
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 06
+- name: JP - zhuhai.uk 03
+  type: socks5
+  server: 139.162.78.109
+  port: 1080
+- name: NL - zhuhai.uk 09
   type: http
-  server: 104.244.210.50
-  port: 9443
-  tls: true
-  sni: 104.244.210.50
-  skip-cert-verify: true
-- name: US - zhuhai.uk 07
-  type: http
-  server: 66.153.187.90
-  port: 8090
-  tls: true
-  sni: 66.153.187.90
-  skip-cert-verify: true
-- name: US - zhuhai.uk 08
-  type: http
-  server: 138.199.35.216
+  server: 84.17.47.123
   port: 9002
   username: 'null'
   password: 'null'
   tls: true
-  sni: 138.199.35.216
+  sni: 84.17.47.123
   skip-cert-verify: true
-- name: US - zhuhai.uk 09
+- name: JP - zhuhai.uk 04
   type: http
-  server: 209.148.53.153
-  port: 8090
+  server: fan.587475.xyz
+  port: 443
+  tls: true
+  sni: fan.587475.xyz
+- name: US - zhuhai.uk 04
+  type: http
+  server: 138.199.35.217
+  port: 9002
   username: 'null'
   password: None
   tls: true
-  sni: 209.148.53.153
+  sni: 138.199.35.217
   skip-cert-verify: true
+- name: RU - zhuhai.uk
+  type: http
+  server: 82.147.71.46
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: HK - zhuhai.uk
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
 - name: HK - zhuhai.uk 02
-  type: anytls
-  server: 56481.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  udp: true
-  skip-cert-verify: true
-- name: TW - zhuhai.uk
-  type: http
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: tw4-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- name: CY - zhuhai.uk
-  type: http
-  server: 213.207.132.2
-  port: 9443
-  tls: true
-  skip-cert-verify: true
-- name: GB - zhuhai.uk 02
   type: vless
-  server: 91.196.163.185
+  server: 104.26.1.117
   port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  uuid: bdde0eb9-62c6-4d30-ac96-ab10d8eb7939
   tls: true
-  servername: uk1.connectsuite.org
-  client-fingerprint: firefox
+  servername: erupencompanypdr.pages.dev
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /cdn-cgi/ws
+    path: /ISoOMY675XVPxHG4
     headers:
-      Host: uk1.connectsuite.org
-- name: US - zhuhai.uk 10
-  type: http
-  server: 35.233.232.48
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 11
-  type: http
-  server: 198.44.137.19
-  port: 9443
-  tls: true
-  sni: 198.44.137.19
-  skip-cert-verify: true
-- name: HR - zhuhai.uk
-  type: http
-  server: 154.47.29.161
-  port: 443
-  tls: true
-  sni: 154.47.29.161
-  skip-cert-verify: true
-- name: JP - zhuhai.uk
-  type: socks5
-  server: 101.36.104.46
-  port: 10808
-- name: JP - zhuhai.uk 02
-  type: socks5
-  server: 103.248.150.238
-  port: 42000
-  username: tB4vN7qP
-  password: J5rM2xL9
+      Host: erupencompanypdr.pages.dev
 - name: KR - zhuhai.uk
   type: socks5
   server: 121.169.46.116
@@ -277,29 +272,18 @@ proxies:
   username: Og%3D%3D
   password: Og%3D%3D
 - name: SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: SG - zhuhai.uk 02
   type: http
   server: 154.26.139.24
   port: 443
   tls: true
   skip-cert-verify: true
-- name: VN - zhuhai.uk
-  type: socks5
-  server: 221.133.22.195
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-- name: ID - zhuhai.uk
-  type: socks5
-  server: 203.84.138.59
-  port: 62000
-  username: 9tcjLp2W
-  password: RRWtX6XP
+- name: SG - zhuhai.uk 02
+  type: anytls
+  server: taiji.lol
+  port: 34675
+  password: f96cbf56-d2fa-4524-b51b-9fe3685ad319
+  udp: true
+  skip-cert-verify: true
 - name: 🇨🇦CA加拿大丨yoyapai.com
   type: trojan
   server: 104.16.73.213
@@ -7875,47 +7859,41 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 丹麦 V2CROSS.COM_P
+  - 美国+亚利桑那州马里科帕县菲尼克斯市Nobis技术集团有限公司_P
+  - 美国 加州_P
+  - 美国 _P
+  - 美国+加州_P
   - 乌克兰 V2CROSS.COM_P
   - 乌克兰 V2CROSS.COM_P_1
+  - 西班牙 V2CROSS.COM_P
+  - 美国 _P_1
   - 乌克兰 V2CROSS.COM_P_2
-  - 乌克兰 V2CROSS.COM_P_3
-  - 丹麦+V2CROSS.COM_P
   - 美国 V2CROSS.COM_P
-  - 乌克兰+V2CROSS.COM_P_1
-  - 美国+加州_P
-  - 乌克兰 V2CROSS.COM_P_4
-  - 美国+联合航空通信网络(北部通用)_P
-  - 乌克兰 V2CROSS.COM_P_5
-  - 新西兰+V2CROSS.COM_P
-  - 乌克兰 V2CROSS.COM_P_6
-  - 乌克兰+V2CROSS.COM_P_2
-  - HK - zhuhai.uk
+  - 美国+Xerox_P
+  - 美国 加州_P_1
+  - 英国 V2CROSS.COM_P
+  - NL - zhuhai.uk
   - US - zhuhai.uk 02
   - US - zhuhai.uk 03
-  - US - zhuhai.uk 04
-  - GB - zhuhai.uk
-  - AL - zhuhai.uk
-  - GR - zhuhai.uk
-  - DE - zhuhai.uk
-  - US - zhuhai.uk 06
-  - US - zhuhai.uk 07
-  - US - zhuhai.uk 08
-  - US - zhuhai.uk 09
-  - HK - zhuhai.uk 02
-  - TW - zhuhai.uk
-  - CY - zhuhai.uk
-  - GB - zhuhai.uk 02
-  - US - zhuhai.uk 10
-  - US - zhuhai.uk 11
-  - HR - zhuhai.uk
-  - JP - zhuhai.uk
+  - NL - zhuhai.uk 02
+  - NL - zhuhai.uk 03
   - JP - zhuhai.uk 02
+  - LU - zhuhai.uk
+  - GB - zhuhai.uk
+  - NL - zhuhai.uk 04
+  - ID - zhuhai.uk
+  - LV - zhuhai.uk
+  - NL - zhuhai.uk 05
+  - JP - zhuhai.uk 03
+  - NL - zhuhai.uk 09
+  - JP - zhuhai.uk 04
+  - US - zhuhai.uk 04
+  - RU - zhuhai.uk
+  - HK - zhuhai.uk
+  - HK - zhuhai.uk 02
   - KR - zhuhai.uk
   - SG - zhuhai.uk
   - SG - zhuhai.uk 02
-  - VN - zhuhai.uk
-  - ID - zhuhai.uk
   - 🇨🇦CA加拿大丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
   - ❓未知丨yoyapai.com
@@ -7935,53 +7913,53 @@ proxy-groups:
   - 🇫🇷FR法國丨yoyapai.com_1
   - ❓未知丨yoyapai.com_1
   - 🇫🇷法国丨yoyapai.com_1
+  - 🇨🇦CA加拿大丨yoyapai.com_8
+  - 🇨🇦CA加拿大丨yoyapai.com_9
+  - 🇧🇷BR巴西圣保罗丨yoyapai.com
+  - 🇳🇴NO挪威丨yoyapai.com
+  - ❓未知丨yoyapai.com_3
+  - 🇺🇸US美國丨yoyapai.com_2
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 丹麦 V2CROSS.COM_P
+  - 美国+亚利桑那州马里科帕县菲尼克斯市Nobis技术集团有限公司_P
+  - 美国 加州_P
+  - 美国 _P
+  - 美国+加州_P
   - 乌克兰 V2CROSS.COM_P
   - 乌克兰 V2CROSS.COM_P_1
+  - 西班牙 V2CROSS.COM_P
+  - 美国 _P_1
   - 乌克兰 V2CROSS.COM_P_2
-  - 乌克兰 V2CROSS.COM_P_3
-  - 丹麦+V2CROSS.COM_P
   - 美国 V2CROSS.COM_P
-  - 乌克兰+V2CROSS.COM_P_1
-  - 美国+加州_P
-  - 乌克兰 V2CROSS.COM_P_4
-  - 美国+联合航空通信网络(北部通用)_P
-  - 乌克兰 V2CROSS.COM_P_5
-  - 新西兰+V2CROSS.COM_P
-  - 乌克兰 V2CROSS.COM_P_6
-  - 乌克兰+V2CROSS.COM_P_2
-  - HK - zhuhai.uk
+  - 美国+Xerox_P
+  - 美国 加州_P_1
+  - 英国 V2CROSS.COM_P
+  - NL - zhuhai.uk
   - US - zhuhai.uk 02
   - US - zhuhai.uk 03
-  - US - zhuhai.uk 04
-  - GB - zhuhai.uk
-  - AL - zhuhai.uk
-  - GR - zhuhai.uk
-  - DE - zhuhai.uk
-  - US - zhuhai.uk 06
-  - US - zhuhai.uk 07
-  - US - zhuhai.uk 08
-  - US - zhuhai.uk 09
-  - HK - zhuhai.uk 02
-  - TW - zhuhai.uk
-  - CY - zhuhai.uk
-  - GB - zhuhai.uk 02
-  - US - zhuhai.uk 10
-  - US - zhuhai.uk 11
-  - HR - zhuhai.uk
-  - JP - zhuhai.uk
+  - NL - zhuhai.uk 02
+  - NL - zhuhai.uk 03
   - JP - zhuhai.uk 02
+  - LU - zhuhai.uk
+  - GB - zhuhai.uk
+  - NL - zhuhai.uk 04
+  - ID - zhuhai.uk
+  - LV - zhuhai.uk
+  - NL - zhuhai.uk 05
+  - JP - zhuhai.uk 03
+  - NL - zhuhai.uk 09
+  - JP - zhuhai.uk 04
+  - US - zhuhai.uk 04
+  - RU - zhuhai.uk
+  - HK - zhuhai.uk
+  - HK - zhuhai.uk 02
   - KR - zhuhai.uk
   - SG - zhuhai.uk
   - SG - zhuhai.uk 02
-  - VN - zhuhai.uk
-  - ID - zhuhai.uk
   - 🇨🇦CA加拿大丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
   - ❓未知丨yoyapai.com
